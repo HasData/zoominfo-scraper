@@ -4,6 +4,10 @@
 
 # ZoomInfo Scrapers (Python & Node.js)
 
+To get pages without running browsers and proxies yourself, use the [Web Scraping API](https://hasdata.com/apis/web-scraping-api?utm_source=github&utm_medium=syndication&utm_campaign=zoominfo-scraper) from HasData.
+
+[Get an API key](https://app.hasdata.com/sign-up?utm_source=github&utm_medium=syndication&utm_campaign=zoominfo-scraper) | [API documentation](https://docs.hasdata.com/apis/web-scraping-api/quickstart?utm_source=github&utm_medium=syndication&utm_campaign=zoominfo-scraper)
+
 [![HasData_bannner](banner.png)](https://hasdata.com/?utm_source=github&utm_medium=syndication&utm_campaign=how-to-scrape-zoominfo&utm_content=zoominfo-scraper-readme)
 
 A collection of scripts for scraping ZoomInfo data (profiles, companies, search results, universal) in Python and NodeJS.
