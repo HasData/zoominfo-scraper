@@ -72,6 +72,7 @@ This section contains Python scripts for scraping ZoomInfo profiles, companies, 
 
 **Notes:**
 
+* Runs on SeleniumBase. Install it with `pip install seleniumbase`, which downloads a matching ChromeDriver on the first run.
 * All scripts export data in JSON format.
 * Random delays are used to reduce risk of blocks.
 * [Proxy](https://hasdata.com/blog/proxies-for-web-scraping?utm_source=github&utm_medium=syndication&utm_campaign=how-to-scrape-zoominfo&utm_content=zoominfo-scraper-readme) support helps with rate-limits and IP bans.
@@ -112,5 +113,5 @@ These scripts are for **educational purposes** only. Check ZoomInfo’s Terms of
 ## 📎 More Resources
 
 * Guide: [The Complete Guide to ZoomInfo Scraping in Python](https://hasdata.com/blog/how-to-scrape-zoominfo?utm_source=github&utm_medium=syndication&utm_campaign=how-to-scrape-zoominfo&utm_content=zoominfo-scraper-readme)
-* Discord: [Join the community](https://discord.com/invite/QeuPtWpkAt)
+* Discord: [Join the community](https://hasdata.com/join-discord)
 * Star this repo if helpful ⭐

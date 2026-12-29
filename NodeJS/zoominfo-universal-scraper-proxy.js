@@ -12,7 +12,7 @@ const proxy = "user123:securepass@proxy-provider.com:8000";
   const browser = await puppeteer.launch({
     headless: false,
     args: [
-      `--proxy-server=${proxy.split('@')[1]}`, // only host:port for Chromium
+      `--proxy-server=${proxy.split('@').pop()}`, // only host:port for Chromium
       '--no-sandbox',
       '--disable-setuid-sandbox'
     ]
