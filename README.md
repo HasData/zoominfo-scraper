@@ -96,6 +96,8 @@ This section contains Node.js scripts for ZoomInfo scraping. They follow the sam
 * JSON output is ready for parsing or further processing.
 * Proxy usage and [residential proxy rotation](https://hasdata.com/blog/rotating-proxies-for-web-scraping?utm_source=github&utm_medium=syndication&utm_campaign=how-to-scrape-zoominfo&utm_content=zoominfo-scraper-readme) is optional but recommended for large scraping tasks.
 
+These examples come from the HasData team. HasData is a web scraping API for high-volume structured data, with [ready APIs for more than 30 sources](https://hasdata.com/apis/?utm_source=github&utm_medium=syndication&utm_campaign=how-to-scrape-zoominfo&utm_content=zoominfo-scraper-readme-link) under one key.
+
 ## Disclaimer
 
 These scripts are for **educational purposes** only. Check ZoomInfo’s Terms of Service and [legal guidance on web scraping](https://hasdata.com/blog/is-web-scraping-legal?utm_source=github&utm_medium=syndication&utm_campaign=how-to-scrape-zoominfo&utm_content=zoominfo-scraper-readme).
