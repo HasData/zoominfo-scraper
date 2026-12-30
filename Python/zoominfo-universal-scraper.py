@@ -45,7 +45,7 @@ with SB(uc=True, test=True) as sb:
             elif "403" in err_msg:
                 print(f"Page {page}: Forbidden (403), switch IP/proxy and retry next day")
             elif "503" in err_msg:
-                print(f"Page {page}: Service unavailable (503), ZoomInfo outage, retry after 5 min")
+                print(f"Page {page}: Service unavailable (503), ZoomInfo outage, retry after 30-60s")
                 time.sleep(random.uniform(30, 60))
             else:
                 print(f"Page {page} unknown error:", e)

@@ -70,6 +70,8 @@ This section contains Python scripts for scraping ZoomInfo profiles, companies, 
 | `zoominfo-universal-scraper.py`       | General-purpose scraper for any ZoomInfo URL (profile, company, search).                             |
 | `zoominfo-universal-scraper-proxy.py` | Same as universal scraper but supports proxy authentication and usage.                               |
 
+Put your own proxy in `proxy_string` in `zoominfo-universal-scraper-proxy.py`, as `user:pass@host:port` or `host:port`.
+
 **Notes:**
 
 * Runs on SeleniumBase. Install it with `pip install seleniumbase`, which downloads a matching ChromeDriver on the first run.
@@ -81,6 +83,8 @@ This section contains Python scripts for scraping ZoomInfo profiles, companies, 
 ## Node.js ZoomInfo Scrapers
 
 This section contains Node.js scripts for ZoomInfo scraping. They follow the same pattern as the Python scripts. Each one extracts the JSON embedded in the page and waits a random delay between steps, and `zoominfo-universal-scraper-proxy.js` routes traffic through an authenticated proxy.
+
+Put your own proxy in `proxy` in `zoominfo-universal-scraper-proxy.js`, as `user:pass@host:port` or `host:port`.
 
 | Script                                | Description                                                 |
 | ------------------------------------- | ----------------------------------------------------------- |

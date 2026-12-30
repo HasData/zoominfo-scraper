@@ -6,7 +6,7 @@ const pages = 5; // max 5 pages
 let allData = [];
 
 // Proxy string: "username:password@host:port" or "host:port"
-const proxy = "user123:securepass@proxy-provider.com:8000";
+const proxy = "USER:PASS@PROXY_HOST:PORT"; // your proxy, or "PROXY_HOST:PORT" without a login
 
 (async () => {
   const browser = await puppeteer.launch({

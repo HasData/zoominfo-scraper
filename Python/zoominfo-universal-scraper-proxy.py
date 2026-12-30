@@ -9,7 +9,7 @@ all_data = []
 
 # Format: "username:password@ip:port" or "ip:port"
 # Note: Do not use 'http://' prefix inside the SB context argument
-proxy_string = "user123:securepass@proxy-provider.com:8000"
+proxy_string = "USER:PASS@PROXY_HOST:PORT"  # your proxy, or "PROXY_HOST:PORT" without a login
 
 
 with SB(uc=True, test=True, proxy=proxy_string) as sb:  # <-- add proxy here
@@ -50,7 +50,7 @@ with SB(uc=True, test=True, proxy=proxy_string) as sb:  # <-- add proxy here
             elif "403" in err_msg:
                 print(f"Page {page}: Forbidden (403), switch IP/proxy and retry next day")
             elif "503" in err_msg:
-                print(f"Page {page}: Service unavailable (503), ZoomInfo outage, retry after 5 min")
+                print(f"Page {page}: Service unavailable (503), ZoomInfo outage, retry after 30-60s")
                 time.sleep(random.uniform(30, 60))
             else:
                 print(f"Page {page} unknown error:", e)
